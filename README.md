@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة trackio للغة APL
 
 مكتبة trackio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `trackio`.
